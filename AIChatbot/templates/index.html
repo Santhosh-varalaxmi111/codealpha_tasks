@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova | AI Chat Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">NOVA</div>
+            <p class="sidebar-subtitle">AI Chat Assistant</p>
+
+            <button class="new-chat" id="newChat">+ New Chat</button>
+
+            <p class="sidebar-heading">Workspace</p>
+
+            <div class="sidebar-item">⌂ &nbsp; Home</div>
+            <div class="sidebar-item">◷ &nbsp; Recent Chats</div>
+            <div class="sidebar-item">☆ &nbsp; Saved</div>
+
+            <div style="margin-top: auto;">
+                <p class="sidebar-heading">About</p>
+                <div class="sidebar-item">ⓘ &nbsp; About Nova</div>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="chat-header">
+
+                <h2>AI Chat Assistant</h2>
+
+                <div>
+                    <span class="status-dot"></span>
+                    <span class="status">Online</span>
+                </div>
+
+            </header>
+
+
+            <!-- Chat Messages -->
+            <section class="chat-messages" id="chatMessages">
+
+                <div class="welcome-section">
+
+                    <h2>Hello! I'm Nova.</h2>
+
+                    <p>
+                        Welcome! I'm here to help you explore ideas,
+                        find information and have meaningful conversations.
+                    </p>
+
+                </div>
+
+                <div class="message bot">
+
+                    <div class="avatar">N</div>
+
+                    <div class="message-content">
+                        Hello! How can I help you today?
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Suggestions -->
+            <div class="suggestions">
+
+                <button data-message="Hello!">
+                    Say hello
+                </button>
+
+                <button data-message="What can you do?">
+                    What can you do?
+                </button>
+
+                <button data-message="Tell me something interesting">
+                    Something interesting
+                </button>
+
+            </div>
+
+
+            <!-- Input -->
+            <form id="chatForm" class="chat-input-area">
+
+                <div class="input-wrapper">
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Message Nova..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" class="send-button">
+                        ↑
+                    </button>
+
+                </div>
+
+                <p class="footer-text">
+                    Nova · AI Chat Assistant
+                </p>
+
+            </form>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
